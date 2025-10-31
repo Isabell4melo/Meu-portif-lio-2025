@@ -1,0 +1,285 @@
+#h1 {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color:rgb(134, 38, 4);
+    width: 100%
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    min-height: 15vh;
+    background-color: rgb(236, 154, 123);
+    
+
+}
+
+h1 {
+    font-size: 4rem;
+}
+#apresentacao {
+    display: flex;
+
+}
+
+#isabella {
+    margin-left: auto;
+    height: 85vh;
+    width: 40vw;
+    border-radius: 10em;
+    max-width: 100%;
+    margin-left: 95%;
+} 
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+#nav {
+   display: flex;
+   flex-direction: column;
+   background-color: rgb(244, 210, 216);
+   justify-content: center;
+   align-content: space-between;
+   
+}
+
+#botoes {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    padding: 0.8em 1.5em;
+    gap: 1rem;
+    cursor: pointer;
+    margin: 5%;
+    margin-top: 10%;
+    margin-right: 82%;
+    align-items: center;
+    justify-content: center;
+    min-width: fit-content;
+    flex: 0 1 auto;
+
+}
+
+button:hover{
+    background-color: rgb(251, 203, 185);
+    cursor: wait;
+    transform: scale(1.05);
+    text-shadow: 0 0 10px rgb(226, 107, 145), 0 0 20px rgb(239, 39, 195), 0 0 30px rgb(240, 48, 135);
+
+}
+
+.botao_sobre {
+    height: 10vh;
+    width: 15vw;
+    border-bottom-left-radius: 50;
+    background-color:coral;
+    border: solid;
+    margin: 25px;
+
+}
+
+.botao_habili {
+    height: 10vh;
+    width: 15vw;
+    border-bottom-left-radius: 50;
+    background-color:coral;
+    align-self: auto;
+    margin: 25px;
+   
+}
+
+.botao_educa {
+    height: 10vh;
+    width: 15vw;
+    border-bottom-left-radius: 50;
+    background-color:coral;
+    align-self: auto;
+    margin: 25px;
+}
+
+.botao_proje {
+    height: 10vh; 
+    width: 15vw;
+    border-bottom-left-radius: 50;
+    background-color:coral;
+    align-self: auto;
+    margin: 25px;
+}
+
+.botao_sobre > a {
+    height: 5vh;
+    width: 10vw;
+}
+
+
+body {
+     background-color: rgb(244, 210, 216);
+}
+
+#sobre {
+    border: 5px solid coral;
+    border-radius: 15%;
+    text-align: center;
+    font-size: 2rem;
+    margin: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#habili {
+    border: 5px solid coral;
+    border-radius: 15%;
+    text-align: center;
+    font-size: 2rem;
+    margin: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+#educa {
+    border: 5px solid coral;
+    border-radius: 15%;
+    text-align: center;
+    font-size: 2rem;
+    margin: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#proje {
+    border: 5px solid coral;
+    border-radius: 15%;
+    text-align: center;
+    font-size: 2rem;
+    margin: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+
+
+#footer {
+    display: flex;
+    font-size: 2em;
+    text-align: end;
+    text-decoration-color: coral;
+    text-decoration: double;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    justify-content: space-between;
+    margin-left: 50%;
+    
+    
+}
+
+footer > p {
+    display: flex;
+    text-align: left;
+    font-size: 2em;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin-top: 9rem;
+    color: coral;
+    text-decoration-line:underline;
+    margin-inline-end: 5%;
+    padding: 0.8em 1.5em;
+    gap: 1rem;
+    cursor: pointer;
+}
+
+
+#git {
+    color: coral;
+
+}
+
+#email {
+    color: coral;
+}
+
+#linkedin {
+    color: coral;
+}
+
+#botao1 {
+   color:rgb(134, 38, 4);
+  text-decoration: none;
+  font-size: clamp(2rem, 10vw, 1rem);
+  display: block;
+  text-align: center;
+  white-space: nowrap;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+
+#botao2 {
+     color:rgb(134, 38, 4);
+  text-decoration: none;
+  font-size: clamp(2rem, 10vw, 1rem);
+  display: block;
+  text-align: center;
+  white-space: nowrap;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+
+#botao3 {
+      color:rgb(134, 38, 4);
+  text-decoration: none;
+  font-size: clamp(2rem, 10vw, 1rem);
+  display: block;
+  text-align: center;
+  white-space: nowrap;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+
+#botao4 {
+   color:rgb(134, 38, 4);
+  text-decoration: none;
+  font-size: clamp(2rem, 10vw, 1rem);
+  display: block;
+  text-align: center;
+  white-space: nowrap;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+
+#projeto1 {
+    color:rgb(134, 38, 4);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 2rem;
+    border-style: 5px solid;
+    margin: 20px;
+}
+
+#projeto2 {
+    color:rgb(134, 38, 4);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 2rem;
+    border-style: 5px solid;
+    margin: 20px;
+}
+
+#sobre > h2 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: coral;
+}
+
+#habili > h2 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: coral;
+}
+
+#educa > h2 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: coral;
+}
+
+#proje > h2 {
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: coral;
+}
+
+@media (max-width: 600px) {
+  #botoes button {
+    width: 100%;
+  }
+
